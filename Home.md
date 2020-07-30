@@ -1,4 +1,8 @@
-
+    <br/>  
+    <br/>
+    <p align="center">
+     <img  width="450" height="280" alt="Types of API in gRPC" src="../assets/koru1.png">
+    </p>
 ## Welcome to the expert-eureka wiki!
 Expert Eureka will be covering my Bachelor in I.T project course (PRJ701). I have decided to do work placement instead of a research project or building an application.
 ### About the workplace
