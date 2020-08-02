@@ -6,7 +6,7 @@ I have completed a Learning Selenium LinkedIn course, several Selenium WebDriver
 Not only that I have attended a 2-hour Software Testing class at Nelson Marlborough Institute of Technology.
 
 ## What have I learned and why I have learned this 
-Learning by **doing straight away** is the best way to learn in my experience and a lot more interesting. Right from the very first course, I learned how to use **Selenium with JavaScript**. PLINK software uses the AngularJS framework which uses JavaScript language, fortunately Selenium supports JavaScript and many other popular languages. 
+Learning by **doing straight away** is the best way to learn in my experience and a lot more interesting. Right from the very first course, I learned how to use **Selenium with JavaScript**. PLINK software uses the AngularJS framework which uses JavaScript language, fortunately, Selenium supports JavaScript and many other popular languages. 
 
 Learning **how to configure the Selenium WebDriver** with all the possible settings is not as complex as initially believed. I installed the gecko and chrome driver to be able to execute my tests in Firefox or Chrome browsers of my choosing.
 
@@ -15,5 +15,8 @@ I am now capable of **handling all kinds of form inputs** and have learned how t
 Another important skill I had not previously taken time to investigate in the code editor Visual Studio Code was **how to debug my code**. In order to understand why a programmer is not getting the expected results, this is a must in the tool kit. 
 
 I have briefly looked at the **Selenium IDE Recorder** a Firefox and Chrome Plugin that can record actions to be performed on web pages requiring no coding skills what so ever.
-
+## TODO
+- [x] Research automated software tools to trial
+- [x] Find Tutorials
+- [ ] Evaluate and document 
 
