@@ -4,3 +4,5 @@
 
 **Getting started**
 
+* [Research](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
+
