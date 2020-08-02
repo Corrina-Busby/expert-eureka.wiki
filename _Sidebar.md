@@ -4,5 +4,5 @@
 
 **Getting started**
 
-* [It's all go!](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
+* [It's all go!](https://github.com/Corrina-Busby/expert-eureka/wiki/It's-all-go!)
 
