@@ -8,9 +8,9 @@ Not only that I have attended a 2-hour Software Testing class at Nelson Marlboro
 ## What have I learned and why I have learned this 
 Learning by **doing straight away** is the best way to learn in my experience and a lot more interesting. Right from the very first course, I learned how to use **Selenium with JavaScript**. PLINK software uses the AngularJS framework which uses JavaScript language, fortunately, Selenium supports JavaScript and many other popular languages. 
 
-Learning **how to configure the Selenium WebDriver** with all the possible settings is not as complex as initially believed. I installed the gecko and chrome driver to be able to execute my tests in Firefox or Chrome browsers of my choosing.
+Learning how to configure the Selenium WebDriver with all the possible settings is not as complex as initially believed. I installed the gecko and chrome driver to be able to execute my tests in Firefox or Chrome browsers of my choosing.
 
-I am now capable of **handling all kinds of form inputs** and have learned how to find elements on a web page the easiest way possible using **CSS and XPATH selectors** which are two of eight ways of finding elements on web pages.
+I am now capable of handling all kinds of form inputs and have learned how to find elements on a web page the easiest way possible by using **CSS and XPATH selectors** which are two of eight ways of finding elements on web pages.
 
 Another important skill I had not previously taken time to investigate in the code editor Visual Studio Code was **how to debug my code**. In order to understand why a programmer is not getting the expected results, this is a must in the tool kit. 
 
