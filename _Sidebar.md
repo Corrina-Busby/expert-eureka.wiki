@@ -8,4 +8,4 @@
 
 * [Research](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
 
-* [Week4](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
+* [Week 4](https://github.com/Corrina-Busby/expert-eureka/wiki/Week-4)
