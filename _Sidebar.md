@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/Corrina-Busby/expert-eureka/wiki)
+* [Welcome](https://github.com/Corrina-Busby/expert-eureka/wiki)
 
 **Getting started**
 
