@@ -12,4 +12,4 @@
 
 **Testing Progress**
 
-* [Creating tests](https://github.com/Corrina-Busby/expert-eureka/wiki/Week-4)
+* [Testing and Maintenance](https://github.com/Corrina-Busby/expert-eureka/wiki/Testing-and-Maintenance)
