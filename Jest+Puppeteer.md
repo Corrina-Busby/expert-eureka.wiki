@@ -1,9 +1,9 @@
-### Talks with the dev team
+## Stand-ups
 In meeting with the PLINK dev team with the suggestion of looking into JEST with Puppeteer automation software tool, turns out, JEST is currently in use on the backend with one of PLINK's React.js applications. My supervisor Josh then runs me through the ins and outs of how PLINK are using the JEST testing framework to help me get started with covering the basics of jest testing, like using the describe blocks and the keywords *it* and *expect*. Then moving into snapshots, snapshots are a key feature for front-end testing for verifying the integrity of objects on an application. We also had a look at Jest's built-in coverage reports, not entirely sure what this means just yet but, say I only test 90% of my code, then bugs in the other 10% will be discovered only in production. I could be wrong with that conclusion, no biggy, this weekend time will be put aside to kick off a Jest project gaining a better feel for potentially a Jest testing software implementation. 
 
 After a thorough walkthrough with dev.Josh I came away with a better understanding of JEST software testing. It was definitely a better learning experience than following an online tutorial. 
 
-### Jest Is Pretty Simple to Setup
+### Jest is Pretty Simple to Setup
 Jest is a great alternative to Selenium Webdriver and WebdriverIO, with Google's Puppeteer + Headless Chrome. 
 Better yet, Udemy has an Automated Software Testing with Puppeteer course using Jest to get me started. 
 

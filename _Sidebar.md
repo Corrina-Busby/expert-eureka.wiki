@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/Corrina-Busby/expert-eureka/wiki)
+* [Welcome](https://github.com/Corrina-Busby/expert-eureka/wiki)
 
 **Getting started**
 
@@ -9,6 +9,8 @@
 * [Research](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
 
 * [Week 4](https://github.com/Corrina-Busby/expert-eureka/wiki/Week-4)
+
+**Testing Progress**
 
 * [Regression Testing](https://github.com/Corrina-Busby/expert-eureka/wiki/Testing-and-Maintenance)
 
