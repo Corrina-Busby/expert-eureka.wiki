@@ -9,3 +9,9 @@
 * [Research](https://github.com/Corrina-Busby/expert-eureka/wiki/Research)
 
 * [Week 4](https://github.com/Corrina-Busby/expert-eureka/wiki/Week-4)
+
+* [Regression Testing](https://github.com/Corrina-Busby/expert-eureka/wiki/Testing-and-Maintenance)
+
+* [Jest + Puppeteer](https://github.com/Corrina-Busby/expert-eureka/wiki/Jest+Puppeteer)
+
+**Project Setup**
