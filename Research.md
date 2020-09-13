@@ -4,7 +4,10 @@ Selenium appeared to be the most popular with my online search, on that note, Se
 
 I have completed a Learning Selenium LinkedIn course, several Selenium WebDriver/IDE YouTube tutorials, and currently working through a Selenium WebDriver: JavaScript for Beginners 2019 Udemy course.
 Not only that I have attended a 2-hour Software Testing class at Nelson Marlborough Institute of Technology.
-
+## Meetings
+This week all students doing project attended a mandatory meeting to present to others what our ideas for project are. These presentations gave everyone insight into what they were preparing and their goals for this semester. The project coordinator Lars explained NMIT's role with project students and expectations. 
+Following class I had a Plink meeting discussing what my intentions are for the week and what I have done to date. 
+ 
 ### What have I learned and why I have learned this 
 Learning by **doing straight away** is the best way to learn in my experience and a lot more interesting. Right from the very first course, I learned how to use **Selenium with JavaScript**. PLINK software uses the AngularJS framework which uses JavaScript language, fortunately, Selenium supports JavaScript and many other popular languages. 
 
