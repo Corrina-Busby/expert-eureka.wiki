@@ -18,7 +18,8 @@ An update on my progress with refactoring my application, with existing lengthy 
 
 I have completed tests for 3 sections, Login, Permissions and Events. Currently working on Benefits, benefits tests scripts should be somewhat simlar to Events with a little bit extra data to test, therefore, quicker having just learned how to automate the Events tests. 
 
-With 3000k members on the test application loading the data on login is a process, testing can feel timely at the best of times.
+With 3000k members on the test application loading the data on login is a process, testing can feel timely at the best of times. Other than that, I have yet to start adding all the selectors to the main code, by doing so will make for readible code. Currently, the selectors are very lengthy to reduce this issue is to add id selectors with specific naming to identify an action to automate. 
+
 
 
 
