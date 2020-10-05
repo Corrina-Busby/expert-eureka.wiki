@@ -25,7 +25,7 @@ However, the syntax Selenium use was a little complex to get my head around. Usi
 That was then, since talking with Jeremy(PLINK-CEO), Josh(PLINK-Dev.Supervisor) and Ali(NMIT- IT.Tutor) I ended up looking into JEST + Puppeteer, my third and final framework to put under test.
 
 
-## Next Weeks Plan
+## This Weeks Plan
 - [ ] Get project environment setup
 - [ ] Regression Testing  
 - [ ] Update the TAH-testing Excel template 

@@ -47,7 +47,7 @@ In class we look into designing our own testing spread sheet. The tutor has prov
 - [X] Meet with dev team(stand-up)
 - [X] Software Application Testing class
 
-### Next Weeks Plan
+### This Weeks Plan
 - [ ] Folder Structure
 - [ ] Start creating some tests
 - [ ] Meet with dev team(stand-up)
