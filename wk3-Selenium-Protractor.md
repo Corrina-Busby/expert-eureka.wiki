@@ -1,4 +1,6 @@
 ## What Software Automation Tool to go with?
+*9th Aug, 2020* 
+
 Last week, I worked through a Udemy, LinkedIn, and YouTube automation software courses, on top of that I attended a software testing class at NMIT. This week has been much the same with the added task of executing the Regression Test suite on two of Plink's products. 
 ### How can Automating Software Tools improve Plink products?
 There are many benefits for any business creating software applications to automate some of those manually executed regression tests. Most of us have had an experience with applications not working as expected and can lead to many problems, Plink software has tasked me with measuring the quality of PLINK software products in terms of defects found and helping to reduce the risk of problems occurring during operation.
@@ -10,3 +12,17 @@ Selenium is the most popular web browser testing framework supporting various pl
 Next, I looked into Protractor, it runs on top of the selenium web driver. Plink's software applications are angular based and Protractor is specifically created for angular applications. It runs well in chrome browser but not so much on other browsers and supports javascript language only, therefore, I tend to lend more towards Selenium due to Protractor's lack of browser support and who knows, Plink may not stick with angular in the future. 
 ### Issues Encountered 
 To date, I have been following along with tutorials and not bumping into any issues. The setup has taken me some time and learning anything for the first time is a little bit of a thinker. I really just want to get started, hopefully, next week I can put a PLINK software application under test(AUT) next week to see how it goes.  
+
+ Task    | Time 
+ ------- | -------  
+ Plink Regression testing | 4hrs 
+ Updatng / Re-working Regression tests | 4hrs
+ Plink stand-ups(3) | 1hr 
+ Software Applications Class NMIT | 2.5hrs
+ Supervisor Meeting | 1hr
+ Auto-testing tool Research | 1.5hrs 
+ Udemy Selenium course | 4.5hrs
+ Udemy WebdriverIO-Selenium course | 5.5hrs
+ Evaluating Pro's n Con's Auto testing trials | 2hrs
+ Journal Entry | 1hr  
+ **Total Hours** | **27 hours** 

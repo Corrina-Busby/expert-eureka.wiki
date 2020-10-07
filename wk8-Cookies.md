@@ -1,4 +1,6 @@
 ## Meetings
+*13th Sept, 2020*
+
 This week stand up, we discuss a redirection issue I'm having. To test a new selector not yet added to the master code I run test suites with url localhost://8080  the issue is when loggin in I land on whata://url. Testing the newly implemented selector(tag), added to the code for simpler test script writing staying on localhost://8080 is required. 
 Listening to the rest of the Plink team gives me insight to how Plink Software workflows.
 
@@ -15,6 +17,7 @@ Some steps we took:
 
 It appears Chromium could be the issue, when disabling cookies, it enables on login. 
 For now, it has been decided this issue does not stop me from writing tests. Adding Id tags to elements makes writing tests easier to read. I am eager to write tests, therefore, it is suggested we deal with this later. 
+
 > Knowing we tried is great, knowing when to stop and work on something more productive is better. 
 
 ### Git education
@@ -40,17 +43,33 @@ On top of utilizing Jira, I maintain all my tests on an Excel spreadsheet. Every
 Keeping Jira and Excel connected, Jira tickets are linked to the test and all can be found on the main page.
 
 In class we look into designing our own testing spread sheet. The tutor has provided a vague example template to get us started.
-## TODO
+
+ Task    | Time 
+ ------- | -------
+ Re-doing Folder Structure | 2hr
+ Creating tests / Adding Tags | 12hrs
+ Plink stand-ups(3) | 1.5hr 
+ Supervisor Meeting | 1hr
+ Git Learning | 30mins
+ Software Application Testing class | 2hr
+ NMIT Supervisor | 1hr
+ Chromium Trouble Shooting with Dev | 2hrs
+ Chromium Trouble Shooting on my own | 3hrs
+ General Tidy | 2hr
+ Journal Entry | 1.5hr  
+ **Total Hours** | **28 hours** 
+
+
 ### Last Weeks Plan
 - [X] Get project environment setup
 - [X] Start creating some tests
 - [X] Meet with dev team(stand-up)
-- [X] Software Application Testing class
+- [ ] Software Application Testing class - *did not go tooo busy*
 
 ### This Weeks Plan
-- [ ] Folder Structure
-- [ ] Start creating some tests
-- [ ] Meet with dev team(stand-up)
+- [X] Folder Structure - again
+- [X] Create more Tests
+- [X] Meet with dev team(stand-up)
 - [X] Software Application Testing class
 
 

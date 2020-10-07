@@ -1,7 +1,15 @@
 ## Stand-ups
+*23rd Aug, 2020*
+
 In meeting with the PLINK dev team with the suggestion of looking into JEST with Puppeteer automation software tool, turns out, JEST is currently in use on the backend with one of PLINK's React.js applications. My supervisor Josh then runs me through the ins and outs of how PLINK are using the JEST testing framework to help me get started with covering the basics of jest testing, like using the describe blocks and the keywords *it* and *expect*. Then moving into snapshots, snapshots are a key feature for front-end testing for verifying the integrity of objects on an application. We also had a look at Jest's built-in coverage reports, not entirely sure what this means just yet but, say I only test 90% of my code, then bugs in the other 10% will be discovered only in production. I could be wrong with that conclusion, no biggy, this weekend time will be put aside to kick off a Jest project gaining a better feel for potentially a Jest testing software implementation. 
 
-After a thorough walkthrough with dev.Josh I came away with a better understanding of JEST software testing. It was definitely a better learning experience than following an online tutorial. 
+After a thorough walkthrough with dev.Josh I came away with a better understanding of JEST software testing. It was definitely a better learning experience than following an online tutorial.
+ 
+### Seminar & Plink Dev Meeting
+This week all students doing project attended a mandatory meeting to present to others what our ideas for project are. These presentations gave everyone insight into what they were preparing and their goals for this semester. The project coordinator Lars explained NMIT's role with project students and expectations. 
+Catching up with fellow classmates and dicussing what their intentions are for their projects was insightful and interesting. Knowing what other people's project entailed helps with gauging where I am at. 
+
+Following class I had a Plink meeting discussing what my intentions are for the week and what I have done to date. 
 
 ### Jest is Pretty Simple to Setup
 Jest is a great alternative to Selenium Webdriver and WebdriverIO, with Google's Puppeteer + Headless Chrome. 
@@ -24,16 +32,31 @@ However, the syntax Selenium use was a little complex to get my head around. Usi
 
 That was then, since talking with Jeremy(PLINK-CEO), Josh(PLINK-Dev.Supervisor) and Ali(NMIT- IT.Tutor) I ended up looking into JEST + Puppeteer, my third and final framework to put under test.
 
+ Task    | Time 
+ ------- | -------  
+ Seminar | 2hrs
+ Plink stand-ups(3) | 1hr 
+ Software Applications Class NMIT | 2hrs
+ Supervisor Meeting | 1hr
+ Jira Ticket | 30mins
+ Specific Testing | 30mins
+ Jenkins, Bitbucket, Browserstack | 4hrs
+ Auto-testing tool Research | 1.5hr
+ ISTQB Certified Tester Foundation Lvl Syllabus | 1hrs
+ Udemy Auto Software Testing with WebdriverIO 2020 | 14hrs
+ Evaluating Trials | 2hrs
+ Journal Entry | 1hr  
+ **Total Hours** | **30.5 hours** 
 
-## This Weeks Plan
-- [ ] Get project environment setup
-- [ ] Regression Testing  
-- [ ] Update the TAH-testing Excel template 
-- [ ] Software Application Testing class
-- [ ] Meet with dev team(stand-up)
-- [ ] Prj701 compulsory meeting
+### This Weeks Plan
+- [X] Get project environment setup
+- [X] Regression Testing  
+- [X] Update the TAH-testing Excel template 
+- [X] Software Application Testing class
+- [X] Meet with dev team(stand-up)
+- [X] Prj701 compulsory meeting
 
-## Last Weeks Plan
+### Last Weeks Plan
 - [X] Finish automated software tool course on WebdriverIO
 - [X] Research JEST for Selenium JavaScript
 - [X] Evaluate and document 

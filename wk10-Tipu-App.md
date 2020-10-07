@@ -1,5 +1,7 @@
 ### Software testing 
-Working on automating the Benefits section this week. For some relief, many of the test scripts are similar to the Events section. All throughout there have been issues with login, selector issues, exporting, architecture, naming standards, intergration, commits, you name it I no doubt smacked into it. Fortunately for me I have two patient and knowledgeble mentors who offer help when in need. 
+*27th Sept, 2020*
+
+Working on automating the Benefits section this week. For some relief, many of the test scripts are similar to the Events section. All throughout there have been issues with login, selector issues, exporting, architecture, naming standards, intergration, commits, you name it I no doubt smacked into it. Fortunately for me I have two patient and knowledgeble mentors who offer to be my bounce board when in need. 
 
 For instances, spending many hours to solve a problem due to overthinking or doing things the hard way. Come the following day before giving the issue one more bash I ask one of the devs for any suggestions. Most of the time a dev will help resolve a problem I am stuck on within 10-20mins or take me over the basics giving me enough information to carry on with my work. Working in a team is invaluable allowing me to witness how other devs go about tackling an issue and opening me up to other possibilities I had not thought of.   
 
@@ -23,7 +25,17 @@ Events and Benefits sections have mostly all there test suites completed, now wo
 ### Stand-up
 Daily we have a meeting about 10-11am and we say what we have done and what we plan to do. Generally speaking my proposed plan for the day is almost always never completed. Best to not put a short time frame on tasks when there are many variables to consider. 
 
-## This Weeks Plan
+ Task    | Time 
+ ------- | -------
+ Eliminating Bad Code Smells | 4hr
+ Working on Test Suites | 16hrs
+ Plink stand-ups(3) | 1.5hr 
+ Supervisor Meetup | 2hr
+ Plink Meetings | 3hr
+ Journal Entry | 1.5hr  
+ **Total Hours** | **28 hours** 
+
+### This Weeks Plan
 - [ ] Finish writing up test scripts for Benefits section
 - [ ] Regression Testing  
 - [ ] Work through the Tipu App tests 
@@ -31,7 +43,7 @@ Daily we have a meeting about 10-11am and we say what we have done and what we p
 - [ ] Meet with dev team(stand-up)
 - [ ] Prj701 compulsory meeting
 
-## Last Weeks Plan
+### Last Weeks Plan
 - [X] Finish writing up test scripts for Events section
 - [X] Start adding selectors to Te Ao Hunga code
 - [X] Meetings with mahi 

@@ -1,4 +1,5 @@
 ## Jest + Puppeteer 
+*6th Sep, 2020*
 
 JEST is the overall winner, why?
 * Jest uses the describe block the syntax I like moreso, writing in a readable language. Selenium is more for a technical developer this is fine for my understanding, however, if I am to show a non-technical team member how to write a script it will be easier with the following syntax:
@@ -36,18 +37,33 @@ It is not the end of the world because you can use one of the 8 selectors to cre
 * Id
 
 After learning how to interact with a few of the other selectors, my first test logging into the application is successful however, logging out was an issue. Hours later I managed to click on the logout from the dropdown by threading my way up the page until the test passed. Not an ideal looking piece of code but it worked. 
+
 ### Stand-up
 The following morning during Plink Software stand-up, offloading my progress and issues. The dev team's solution is to start adding an Id selector to the code being that this is not a difficult ask or task. Secondly, giving me access to the application to add the required selectors to the code to make this easier for me and future testers. This is an absolute great idea, I am then taken through the process of how this is done. Once again my brain is back into learning and trying to understand the work flow.
 
 Having now a Plink application to add selector tags too requires having a different url. The tests are currently using lets say user@password.com/login url for a username and password login and face@book.com/login url for a Facebook login. To test the added Id selector, checking that it works is tested through add@selector.com/login url if this works I will git push the code change, assign my supervisor to look at the change who will approve the change or not. Until then the permanant change to the code is not made until the supervisor has approved and merged with the master copy. If the code change is approved I can then ideally run the tests on either user@password.com/login and face@book.com/login. 
 
-## Next Weeks Plan
-- [ ] Get project environment setup
-- [ ] Start creating some tests
-- [ ] Meet with dev team(stand-up)
+ Task    | Time 
+ ------- | -------
+ Architecture Folder Structure | 2hr
+ Creating tests | 12hrs
+ Plink stand-ups(3) | 1.5hr 
+ Supervisor Meetup: Setting Up Project | 3hr
+ Git Learning | 1hr
+ Jira Ticket | 30mins 
+ Trouble Shooting url | 5hrs
+ General Tidy | 1hr
+ Journal Entry | 1hr  
+ **Total Hours** | **27 hours** 
+
+
+### Next Weeks Plan
+- [X] Get Project Environment Setup
+- [X] Creating some Test Suites
+- [X] Meet with dev Team(stand-up)
 - [X] Software Application Testing class
 
-## Last Weeks Plan
+### Last Weeks Plan
 - [X] Get project environment setup
 - [X] Regression Testing  
 - [X] Update the TAH-testing Excel template 

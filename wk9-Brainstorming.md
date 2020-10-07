@@ -1,4 +1,6 @@
 ## Meetings and Brainstorming 
+*20th Sept, 2020*
+
 Managing agile workflows for all to be involved whether you are unable to come into office for a collaborative brainstorming session. The Plink team connect via Zoom and use Miro Board software an online whiteboard with digital stick notes. Keeping everyone on the same page CEO and Co-ordinator dev.Josh explain the "Big picture" so to speak helping us visualize ideas for Plink's existing or new near future products. Miro Board is real-time collaboration and it is the closest we can get with feeling like we are all working together in the same room. To speed things along we have a timer of 3 minutes in each section to write down our ideas. Some of the questions I hit a brain block unable to participate, however, seeing other team members line of thoughts helped with understanding the concept and the overall effectiveness of the exercise. We have one more meeting of this sort next Tuesday when we are all available to come into office conducted face-to-face completing the exercise where we can put forward our thoughts or any new ideas that will assist Plink software to deliver the right products for our clients.
 
 ### Stand-up
@@ -21,5 +23,15 @@ I have completed tests for 3 sections, Login, Permissions and Events. Currently 
 With 3000k members on the test application loading the data on login is a process, testing can feel timely at the best of times. Other than that, I have yet to start adding all the selectors to the main code, by doing so will make for readible code. Currently, the selectors are very lengthy to reduce this issue is to add id selectors with specific naming to identify an action to automate. 
 
 
+ Task    | Time 
+ ------- | -------
+ Refactoring | 3hr
+ Working on Test Suites | 16.5hrs
+ Plink stand-ups(3) | 1.5hr 
+ Supervisor Meetup | 1hr
+ Git Learning | 30mins
+ Plink Meetings | 3hr
+ Journal Entry | 1.5hr  
+ **Total Hours** | **27 hours** 
 
 
