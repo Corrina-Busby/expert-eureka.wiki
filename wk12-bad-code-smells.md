@@ -1,5 +1,5 @@
 ## Progress
-*4th Oct, 2020*
+*11th Oct, 2020*
 
 Finished working on a suite, for a change the Members section was easier to write scripts for, moreso the Members sections is similar to other sections, therefore a bit of copy pasting from other files made for a lighter workload.
 Adding selector tags to elements is another task I have been negleting, had I talked to the dev team earlier I would have been adding the selector tags as I was putting the test scripts together weeks ago. Believing adding the tags would cause my tests not to run until I wait for them to be approved OR under some weird impression not all elements accepted ID selectors had me not wanting to add the selectors, assuming by doing so would slow progress. 
