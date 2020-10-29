@@ -1,7 +1,7 @@
 ## What Software Automation Tool to go with?
 *9th Aug, 2020* 
 
-Last week, I worked through a Udemy, LinkedIn, and YouTube automation software courses, on top of that I attended a software testing class at NMIT. This week has been much the same with the added task of executing the Regression Test suite on two of Plink's products. 
+Last week, I worked through a Udemy, LinkedIn, and YouTube automation software courses, on top of that I attended a software testing class at NMIT. This week has been much the same with the added task of executing the Regression Test suite on two of Plink's products. Regression testing the application that will be used to test automated testing on, is required to understand and familliarise myself with the tests that will be automated.
 ### How can Automating Software Tools improve Plink products?
 There are many benefits for any business creating software applications to automate some of those manually executed regression tests. Most of us have had an experience with applications not working as expected and can lead to many problems, Plink software has tasked me with measuring the quality of PLINK software products in terms of defects found and helping to reduce the risk of problems occurring during operation.
 ### Time Management
