@@ -9,15 +9,13 @@ Time management is a something that requires work! The constant effort to keep o
 Learning how to find a flow with report structure has been a bit of a thinker. The project co-ordinator Lars has given the class resources to reflect off and some really good tips for report writing. The Library help has been great and definitely worth the time if help with academic writing is required. The library helper does not read your report or grade your writing in anyway or form, they offer help with APA referencing, paraphasing and sentence leaders. However, writing the report is proving to be a struggle.
 
 ### Meetings
-Morning stand-ups with Plink are invaluable and have helped me progress throughout my workplacement experience. It is not uncommon for me start Stand-up with all my struggles with automated testing, only for the dev team to take the edge off an issue at hand with a few solutions not thought of by me or peer-code through a stopper I have encountered.
+Morning stand-ups with Plink are invaluable and have helped me progress throughout my workplacement experience. It is not uncommon for me start Stand-up with all my struggles with automated testing, only for the dev team to take the edge off an issue at hand with a few solutions not thought of by me or the supervisor an I will peer-code through a stopper encountered.
 
 ### Tests Pass and Fail
 For e2e tests to run on the Pipeline and run against Plink applications, there are a few enviroments all test suites are required to successfully pass. The tests must pass in:
-* non-headless mode
-* headless mode 
-* On the pipeline
-
-The unsuccessful scenarios encountered.
+* non-headless mode - It is standard to start in non-headless mode when creating and debugging test cases
+* headless mode - is the next step, to run the test suites without the browser 
+* On the pipeline - to run tests on the pipeline the tests suites MUST pass in headless mode
 
 **Non-headless mode:**
 
